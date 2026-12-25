@@ -216,7 +216,7 @@ export function rendreInfos(conteneur) {
     </details>`).join("") + `
     <footer class="pied">
       <p class="pied-ornement" aria-hidden="true">❧</p>
-      <p>Made by <a href="https://www.linkedin.com/in/antonin-bareau/" target="_blank" rel="noopener">Antonin Bareau</a> avec l'aide essentielle d'un ou plusieurs LLM</p>
+      <p>Made by <a href="https://antoninbareau.eu" target="_blank" rel="noopener">Antonin Bareau</a> avec l'aide essentielle d'un ou plusieurs LLM</p>
       <p><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">Licence Creative Commons CC BY-NC-SA</a></p>
       <p>Carte © contributeurs OpenStreetMap</p>
     </footer>`;
